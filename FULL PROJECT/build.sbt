@@ -8,4 +8,4 @@ libraryDependencies ++= Seq(
   "org.apache.spark" %% "spark-mllib" % "3.5.7"
 )
 
-Compile / unmanagedSources += (baseDirectory.value / ".." / "DiabetesPipeline.scala")
+Compile / unmanagedSources += (baseDirectory.value / ".." / "SOURCE CODE.scala")

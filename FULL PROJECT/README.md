@@ -19,7 +19,7 @@ python3 -m pip install pyspark==3.5.7
 ./run.sh
 ```
 
-If Spark is installed separately, set `SPARK_HOME` and run `./run.sh`. The script executes the Scala source with `spark-shell`, writes the full console log to `logs/spark_execution.log`, and saves outputs under `results/`. For a conventional sbt project, `build.sbt` provides the matching Spark dependencies and `DiabetesPipeline` is the main class.
+If Spark is installed separately, set `SPARK_HOME` and run `./run.sh`. The script executes the single `SOURCE CODE.scala` file with `spark-shell` (using a temporary load path because the requested filename contains a space), writes the full console log to `logs/spark_execution.log`, and saves outputs under `results/`. For a conventional sbt project, `build.sbt` provides the matching Spark dependencies and `DiabetesPipeline` is the main class.
 
 ## Preprocessing and model design
 
@@ -36,7 +36,7 @@ The test-set confusion matrix produces accuracy and positive-class precision, re
 | `data/original/kaggle_mragpavank_diabetes.zip` | Exact ZIP returned by Kaggle |
 | `data/original/diabetes.csv` | Original extracted dataset, unchanged |
 | `data/SOURCE.md` | Download and verification record |
-| `../DiabetesPipeline.scala` | Single complete Scala and Spark MLlib source file at repository root |
+| `../SOURCE CODE.scala` | Single complete Scala and Spark MLlib source file at repository root |
 | `logs/spark_execution.log` | Complete execution log |
 | `results/data_quality.csv` | Missing and invalid value audit |
 | `results/metrics.csv` | Three-model performance table |
