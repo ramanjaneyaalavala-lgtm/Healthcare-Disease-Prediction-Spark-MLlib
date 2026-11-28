@@ -1,0 +1,3 @@
+PASS: Kaggle ZIP and CSV integrity, original shape and headers
+PASS: three model metrics and saved best-model test predictions
+PASS: five unseen example records, saved model, two screenshots

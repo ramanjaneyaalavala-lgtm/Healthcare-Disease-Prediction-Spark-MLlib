@@ -1,0 +1,10 @@
+column,null_or_nan,invalid_including_null_or_nan
+Pregnancies,0,0
+Glucose,0,5
+BloodPressure,0,35
+SkinThickness,0,227
+Insulin,0,374
+BMI,0,11
+DiabetesPedigreeFunction,0,0
+Age,0,0
+Outcome,0,0

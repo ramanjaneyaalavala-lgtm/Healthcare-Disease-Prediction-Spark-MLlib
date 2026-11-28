@@ -44,6 +44,7 @@ The test-set confusion matrix produces accuracy and positive-class precision, re
 | `results/new_patient_predictions.csv` | Five held-out patient records unseen during training |
 | `results/summary.txt` | Counts, method, scores, selected model, and example predictions |
 | `results/best_model/` | Saved fitted Spark pipeline |
+| `results/best_model.zip` | Archived copy of the saved model for GitHub download |
 | `results/INTERPRETATION.md` | Brief interpretation of measured results |
 | `screenshots/performance_comparison.png` | Browser screenshot of the actual metrics and quality report |
 | `screenshots/new_patient_predictions.png` | Browser screenshot of the actual example predictions |
