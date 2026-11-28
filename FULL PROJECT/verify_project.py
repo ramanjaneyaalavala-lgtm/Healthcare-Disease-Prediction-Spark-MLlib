@@ -7,6 +7,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent
+assert (ROOT.parent / "DiabetesPipeline.scala").is_file()
 RAW = ROOT / "data/original/diabetes.csv"
 ARCHIVE = ROOT / "data/original/kaggle_mragpavank_diabetes.zip"
 EXPECTED_COLUMNS = [

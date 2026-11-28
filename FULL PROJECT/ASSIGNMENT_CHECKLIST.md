@@ -3,7 +3,7 @@
 | Requirement | Evidence |
 | --- | --- |
 | Public original Kaggle dataset, source, owner, file, shape, columns, preserved copy | `data/SOURCE.md`, `data/original/kaggle_mragpavank_diabetes.zip`, `data/original/diabetes.csv` |
-| Load CSV into Spark DataFrame | `src/main/scala/DiabetesPipeline.scala`: `spark.read...schema(schema).csv(dataPath)` |
+| Load CSV into Spark DataFrame | `../DiabetesPipeline.scala`: `spark.read...schema(schema).csv(dataPath)` |
 | Identify and handle missing/invalid values | `results/data_quality.csv`; derived cleaned DataFrame and training-only `Imputer` |
 | Identify eight features and `Outcome` target | Scala `features` and `label` declarations |
 | MLlib vector format and scaling | `VectorAssembler` and `StandardScaler` in each pipeline |

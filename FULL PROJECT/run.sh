@@ -17,7 +17,7 @@ rm -f "$DIABETES_RESULTS/metrics.csv" "$DIABETES_RESULTS/new_patient_predictions
   "$DIABETES_RESULTS/summary.txt"
 cd "$PROJECT_DIR"
 
-printf ':load src/main/scala/DiabetesPipeline.scala\nDiabetesPipeline.main(Array(sys.env("DIABETES_CSV"), sys.env("DIABETES_RESULTS")))\n:quit\n' |
+printf ':load ../DiabetesPipeline.scala\nDiabetesPipeline.main(Array(sys.env("DIABETES_CSV"), sys.env("DIABETES_RESULTS")))\n:quit\n' |
   "$SPARK_HOME/bin/spark-shell" \
     --master 'local[2]' \
     --driver-memory 2g \

@@ -12,7 +12,7 @@ The data is the public [Pima Indians Diabetes Database on Kaggle](https://www.ka
 - Apache Spark 3.5.7 with Scala 2.12, including `spark-shell`.
 - Bash and Python 3 for runtime discovery in the convenience script.
 
-Install the official Spark distribution or install the matching PyPI package (which includes Spark's Scala shell):
+From the `FULL PROJECT` directory, install the official Spark distribution or the matching PyPI package (which includes Spark's Scala shell):
 
 ```bash
 python3 -m pip install pyspark==3.5.7
@@ -27,7 +27,7 @@ The CSV is loaded with an explicit nine-column numeric schema and fail-fast pars
 
 The program splits usable rows into training (80%) and test (20%) subsets with seed `42` **before** fitting preprocessing. Each model has its own Spark `Pipeline` with `Imputer` (median calculated from training rows), `VectorAssembler`, `StandardScaler`, and a classifier. The classifiers are Logistic Regression, Decision Tree, and Random Forest. All three use the same split and feature handling.
 
-The test-set confusion matrix produces accuracy and positive-class precision, recall, and F1. `results/metrics.csv` is the performance comparison table. The highest F1 wins; ties are broken by accuracy and then model name. No metrics are embedded in the code. `results/best_model/` contains the trained Spark `PipelineModel`.
+The test-set confusion matrix produces accuracy and positive-class precision, recall, and F1. `results/metrics.csv` is the performance comparison table. The highest F1 wins; ties are broken by accuracy and then model name. No metrics are embedded in the code. A run writes the trained Spark `PipelineModel` to `results/best_model/`; the repository includes its archived copy at `results/best_model.zip`.
 
 ## Saved evidence and outputs
 
@@ -36,14 +36,14 @@ The test-set confusion matrix produces accuracy and positive-class precision, re
 | `data/original/kaggle_mragpavank_diabetes.zip` | Exact ZIP returned by Kaggle |
 | `data/original/diabetes.csv` | Original extracted dataset, unchanged |
 | `data/SOURCE.md` | Download and verification record |
-| `src/main/scala/DiabetesPipeline.scala` | Complete Scala and Spark MLlib implementation |
+| `../DiabetesPipeline.scala` | Single complete Scala and Spark MLlib source file at repository root |
 | `logs/spark_execution.log` | Complete execution log |
 | `results/data_quality.csv` | Missing and invalid value audit |
 | `results/metrics.csv` | Three-model performance table |
 | `results/test_predictions.csv` | Best-model predictions for all held-out rows |
 | `results/new_patient_predictions.csv` | Five held-out patient records unseen during training |
 | `results/summary.txt` | Counts, method, scores, selected model, and example predictions |
-| `results/best_model/` | Saved fitted Spark pipeline |
+| `results/best_model/` | Fitted Spark pipeline generated when `run.sh` executes |
 | `results/best_model.zip` | Archived copy of the saved model for GitHub download |
 | `results/INTERPRETATION.md` | Brief interpretation of measured results |
 | `screenshots/performance_comparison.png` | Browser screenshot of the actual metrics and quality report |

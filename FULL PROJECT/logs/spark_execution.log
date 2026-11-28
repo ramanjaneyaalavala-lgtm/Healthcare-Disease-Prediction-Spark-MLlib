@@ -1,8 +1,8 @@
 Setting default log level to "WARN".
 To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
-26/11/29 01:12:57 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/29 01:33:30 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
 Spark context Web UI available at http://localhost:4040
-Spark context available as 'sc' (master = local[2], app id = local-1795894977436).
+Spark context available as 'sc' (master = local[2], app id = local-1795896210662).
 Spark session available as 'spark'.
 Welcome to
       ____              __
@@ -15,7 +15,7 @@ Using Scala version 2.12.18 (OpenJDK 64-Bit Server VM, Java 11.0.30)
 Type in expressions to have them evaluated.
 Type :help for more information.
 
-scala> Loading src/main/scala/DiabetesPipeline.scala...
+scala> Loading ../DiabetesPipeline.scala...
 import java.nio.charset.StandardCharsets
 import java.nio.file.{Files, Path, Paths}
 import java.util.Locale
@@ -27,9 +27,9 @@ import org.apache.spark.sql.functions._
 import org.apache.spark.sql.types.{DoubleType, StructField, StructType}
 defined object DiabetesPipeline
 
-scala> 26/11/29 01:12:59 WARN SparkSession: Using an existing Spark session; only runtime SQL configurations will take effect.
-26/11/29 01:13:03 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
-Original Kaggle records: 768
+scala> 26/11/29 01:33:32 WARN SparkSession: Using an existing Spark session; only runtime SQL configurations will take effect.
+26/11/29 01:33:35 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
+[Stage 125:>                                                        (0 + 1) / 1]                                                                                Original Kaggle records: 768
 Usable records: 768
 Training records: 645
 Testing records: 123
